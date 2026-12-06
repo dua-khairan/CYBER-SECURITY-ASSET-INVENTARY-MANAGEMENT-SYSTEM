@@ -1,0 +1,5 @@
+A1|Ali laptop|192.168.1.5|laptop|Secure
+A2|Main server|10.0.0.2|server|At Risk
+A3|Mahir Bey|27.0.07.10|Laptop|Secure
+A4|Cihan|42.13.64.0|mobile|Under Review
+A5|Qais kambeer|76.92.13.86|Router|At Risk
